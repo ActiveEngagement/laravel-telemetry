@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `.github/CODEOWNERS`: `@josephkerkhof` gets a review request on every PR.
+- `.github/dependabot.yml`: every Tuesday, one PR for each ecosystem (Composer, GitHub Actions) with its minor and patch updates, and one grouped PR for each ecosystem's security fixes.
+
 ### Changed
 
 - With keepsuit/laravel-opentelemetry 2.4, spans that succeed have status `Unset` instead of `Ok`.
